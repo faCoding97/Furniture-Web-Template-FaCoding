@@ -1,0 +1,457 @@
+{
+  "theme": {
+    "brand": "#8b5e34",
+    "accent": "#eab308",
+    "bg": "#f9fafb",
+    "fg": "#0b1220"
+  },
+  "layout": {
+    "containerMax": "max-w-5xl",
+    "sectionY": "py-20 sm:py-28",
+    "heroHeight": "min-h-[60vh]",
+    "sliderHeight": "h-[60vh] sm:h-[64vh]"
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Products",
+      "href": "/products"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Contact",
+      "href": "/#contact"
+    }
+  ],
+  "routes": {
+    "productsRoot": "/products"
+  },
+  "org": {
+    "brandName": "Furniture Elixflare",
+    "domain": "https://Furniture.elixflare.com",
+    "social": {
+      "instagram": "https://instagram.com/",
+      "facebook": "https://facebook.com/",
+      "x": "https://x.com/",
+      "youtube": "https://youtube.com/"
+    }
+  },
+  "hero": {
+    "slides": [
+      {
+        "eyebrow": "Solid Wood Dining",
+        "title": "Dining Tables that Bring People Together",
+        "description": "Hand-finished oak and walnut with durable protective oils.",
+        "primaryCta": {
+          "label": "Browse Products",
+          "href": "/products"
+        },
+        "image": "/images/slide1.png",
+        "alt": "Solid wood dining table set in a sunlit room"
+      },
+      {
+        "eyebrow": "Modular Comfort",
+        "title": "Build Your Perfect Living Room",
+        "description": "Configurable sofas, stain-resistant fabrics, easy care.",
+        "primaryCta": {
+          "label": "See Modular Sofas",
+          "href": "/products"
+        },
+        "image": "/images/slide2.png",
+        "alt": "Modular sofa in warm neutral tones"
+      },
+      {
+        "eyebrow": "Bedroom Craft",
+        "title": "Sleep Well with Hand-crafted Bedroom Sets",
+        "description": "Solid timber frames, smooth drawers, quiet hardware.",
+        "primaryCta": {
+          "label": "Shop Bedroom",
+          "href": "/products"
+        },
+        "image": "/images/slide3.png",
+        "alt": "Minimalist wooden bed with side tables"
+      }
+    ]
+  },
+  "valueProps": [
+    {
+      "title": "Craftsmanship",
+      "description": "Joinery-first construction, real timber veneers, and durable finishes."
+    },
+    {
+      "title": "Delivery & Assembly",
+      "description": "Eastern Cape delivery with in-room placement and optional assembly."
+    },
+    {
+      "title": "Transparent Pricing",
+      "description": "Clear ZAR pricing and itemized quotes\u2014no surprises."
+    }
+  ],
+  "features": [
+    {
+      "title": "Sustainably Sourced",
+      "description": "We prioritise FSC-certified timber and responsible supply chains."
+    },
+    {
+      "title": "Warranty Support",
+      "description": "Up to 24 months limited warranty. We stand behind our pieces."
+    },
+    {
+      "title": "Custom Finishes",
+      "description": "Walnut stain, natural oil, or paint\u2014tailor your look."
+    }
+  ],
+  "products": [
+    {
+      "id": "sofa-oak-01",
+      "title": "Harbour Modular Sofa (3-Seater)",
+      "category": "Sofas",
+      "priceZAR": 12500,
+      "materials": [
+        "Solid Pine Frame",
+        "High-density Foam",
+        "Linen Blend"
+      ],
+      "dimensions": "W220 \u00d7 D90 \u00d7 H85 cm",
+      "finish": "Warm Linen Sand",
+      "highlights": [
+        "Stain-resistant fabric",
+        "Modular corner add-ons",
+        "10 cm oak feet"
+      ],
+      "description": "A relaxed, modular three-seater designed for busy living rooms.",
+      "image": "/products/sofa1.png",
+      "warrantyMonths": 24
+    },
+    {
+      "id": "sofa-leather-01",
+      "title": "Cavendish Leather Sofa",
+      "category": "Sofas",
+      "priceZAR": 18900,
+      "materials": [
+        "Kiln-dried Hardwood",
+        "Top-grain Leather"
+      ],
+      "dimensions": "W200 \u00d7 D95 \u00d7 H82 cm",
+      "finish": "Walnut Feet, Tan Leather",
+      "highlights": [
+        "Easy-clean top-grain leather",
+        "Sinuous spring support",
+        "Timeless silhouette"
+      ],
+      "description": "Understated luxury with supportive seating and durable leather.",
+      "image": "/products/sofa2.png",
+      "warrantyMonths": 24
+    },
+    {
+      "id": "table-oak-01",
+      "title": "Oak River Dining Table (6\u20138)",
+      "category": "Dining",
+      "priceZAR": 12000,
+      "materials": [
+        "Solid Oak",
+        "Steel Crossbar"
+      ],
+      "dimensions": "W200 \u00d7 D90 \u00d7 H75 cm",
+      "finish": "Natural Oil",
+      "highlights": [
+        "Hand-sanded edges",
+        "Water-resistant oil",
+        "Stable steel bracing"
+      ],
+      "description": "A centrepiece table in solid oak, perfect for daily meals and gatherings.",
+      "image": "/products/table1.png",
+      "warrantyMonths": 24
+    },
+    {
+      "id": "bench-oak-01",
+      "title": "Oak Companion Bench",
+      "category": "Dining",
+      "priceZAR": 3500,
+      "materials": [
+        "Solid Oak"
+      ],
+      "dimensions": "W180 \u00d7 D35 \u00d7 H45 cm",
+      "finish": "Natural Oil",
+      "highlights": [
+        "Perfect match to River table",
+        "Rounded comfort edge",
+        "Protective feet"
+      ],
+      "description": "A versatile oak bench for dining rooms or entryways.",
+      "image": "/products/bench1.png",
+      "warrantyMonths": 12
+    },
+    {
+      "id": "bed-walnut-01",
+      "title": "Walnut Frame Bed (Queen)",
+      "category": "Bedroom",
+      "priceZAR": 16500,
+      "materials": [
+        "Solid Walnut",
+        "Plywood Slats"
+      ],
+      "dimensions": "W162 \u00d7 D208 \u00d7 H100 cm",
+      "finish": "Walnut Stain + Oil",
+      "highlights": [
+        "Floating design",
+        "Quiet hardware",
+        "Supportive slats"
+      ],
+      "description": "A warm walnut-stained bed that anchors any calm bedroom.",
+      "image": "/products/bed1.png",
+      "warrantyMonths": 24
+    },
+    {
+      "id": "sideboard-oak-01",
+      "title": "Oak Horizon Sideboard",
+      "category": "Storage",
+      "priceZAR": 9800,
+      "materials": [
+        "Solid Oak",
+        "Oak Veneer"
+      ],
+      "dimensions": "W180 \u00d7 D45 \u00d7 H80 cm",
+      "finish": "Natural Oil",
+      "highlights": [
+        "Soft-close doors",
+        "Cable ports",
+        "Adjustable shelves"
+      ],
+      "description": "Media-ready storage with cable management and soft-close doors.",
+      "image": "/products/sideboard1.png",
+      "warrantyMonths": 24
+    },
+    {
+      "id": "desk-ash-01",
+      "title": "Ash Studio Desk",
+      "category": "Office",
+      "priceZAR": 7200,
+      "materials": [
+        "Solid Ash",
+        "Powder-coated Steel"
+      ],
+      "dimensions": "W140 \u00d7 D70 \u00d7 H75 cm",
+      "finish": "Clear Oil, Black Frame",
+      "highlights": [
+        "Cable tray included",
+        "Rounded corners",
+        "Durable powder-coat"
+      ],
+      "description": "A compact, sturdy desk for focused work and clean setups.",
+      "image": "/products/desk1.png",
+      "warrantyMonths": 24
+    },
+    {
+      "id": "chair-dining-01",
+      "title": "Lattice Dining Chair",
+      "category": "Dining",
+      "priceZAR": 1900,
+      "materials": [
+        "Solid Beech",
+        "Upholstered Seat"
+      ],
+      "dimensions": "W48 \u00d7 D56 \u00d7 H86 cm",
+      "finish": "Natural Lacquer",
+      "highlights": [
+        "Supportive backrest",
+        "Comfort foam seat",
+        "Stackable design"
+      ],
+      "description": "Lightweight and comfortable with a supportive backrest.",
+      "image": "/products/chair1.png",
+      "warrantyMonths": 12
+    },
+    {
+      "id": "bookshelf-oak-01",
+      "title": "Oak Ladder Bookshelf",
+      "category": "Storage",
+      "priceZAR": 4200,
+      "materials": [
+        "Solid Oak"
+      ],
+      "dimensions": "W80 \u00d7 D35 \u00d7 H180 cm",
+      "finish": "Natural Oil",
+      "highlights": [
+        "Adjustable shelves",
+        "Wall anchor included",
+        "Slim profile"
+      ],
+      "description": "Display and store without visual bulk in small spaces.",
+      "image": "/products/bookshelf1.png",
+      "warrantyMonths": 24
+    },
+    {
+      "id": "coffee-oak-01",
+      "title": "Round Oak Coffee Table",
+      "category": "Living",
+      "priceZAR": 2800,
+      "materials": [
+        "Solid Oak"
+      ],
+      "dimensions": "\u00d880 \u00d7 H40 cm",
+      "finish": "Natural Oil",
+      "highlights": [
+        "Beveled edge",
+        "Stable tripod base",
+        "Smooth finish"
+      ],
+      "description": "A friendly, rounded coffee table for gathering and play.",
+      "image": "/products/coffee1.png",
+      "warrantyMonths": 12
+    },
+    {
+      "id": "wardrobe-01",
+      "title": "Shoreline Wardrobe (2-Door)",
+      "category": "Bedroom",
+      "priceZAR": 13800,
+      "materials": [
+        "Engineered Wood",
+        "Oak Veneer",
+        "Steel Hinges"
+      ],
+      "dimensions": "W120 \u00d7 D60 \u00d7 H200 cm",
+      "finish": "Natural Oak",
+      "highlights": [
+        "Hanging rail & shelves",
+        "Soft-close hardware",
+        "Ventilation slots"
+      ],
+      "description": "Spacious wardrobe with flexible internal storage.",
+      "image": "/products/wardrobe1.png",
+      "warrantyMonths": 24
+    },
+    {
+      "id": "outdoor-01",
+      "title": "Garden Bench (Teak)",
+      "category": "Outdoor",
+      "priceZAR": 5400,
+      "materials": [
+        "Teak"
+      ],
+      "dimensions": "W150 \u00d7 D60 \u00d7 H90 cm",
+      "finish": "Teak Oil",
+      "highlights": [
+        "Weather-friendly",
+        "Wide armrests",
+        "Brass fixings"
+      ],
+      "description": "Classic teak bench that ages beautifully outdoors.",
+      "image": "/products/outdoor1.png",
+      "warrantyMonths": 12
+    },
+    {
+      "id": "dining-set-01",
+      "title": "Oak Dining Set (Table + 6 Chairs)",
+      "category": "Dining",
+      "priceZAR": 18500,
+      "materials": [
+        "Solid Oak",
+        "Upholstery"
+      ],
+      "dimensions": "Table W200 \u00d7 D90 \u00d7 H75 cm",
+      "finish": "Natural Oil",
+      "highlights": [
+        "Bundle value",
+        "Family-friendly finish",
+        "Chairs pre-assembled"
+      ],
+      "description": "Complete dining bundle with matching chairs and protective oil finish.",
+      "image": "/products/diningset1.png",
+      "warrantyMonths": 24
+    },
+    {
+      "id": "tv-stand-01",
+      "title": "Lowline TV Stand",
+      "category": "Storage",
+      "priceZAR": 3600,
+      "materials": [
+        "Engineered Wood",
+        "Oak Veneer"
+      ],
+      "dimensions": "W160 \u00d7 D40 \u00d7 H45 cm",
+      "finish": "Natural Oak",
+      "highlights": [
+        "Cable ports",
+        "Open shelf & doors",
+        "Adjustable feet"
+      ],
+      "description": "A minimal TV stand with just the right compartments.",
+      "image": "/products/tv1.png",
+      "warrantyMonths": 12
+    },
+    {
+      "id": "nightstand-01",
+      "title": "Oak Nightstand",
+      "category": "Bedroom",
+      "priceZAR": 1600,
+      "materials": [
+        "Solid Oak",
+        "Oak Veneer"
+      ],
+      "dimensions": "W45 \u00d7 D40 \u00d7 H55 cm",
+      "finish": "Natural Oil",
+      "highlights": [
+        "Soft-close drawer",
+        "Open shelf",
+        "Protective oil"
+      ],
+      "description": "Bedside essential with a smooth, quiet drawer.",
+      "image": "/products/nightstand1.png",
+      "warrantyMonths": 12
+    }
+  ],
+  "testimonials": [
+    {
+      "quote": "Beautiful craftsmanship and friendly delivery team.",
+      "name": "Thandi M.",
+      "role": "Homeowner"
+    },
+    {
+      "quote": "Pricing was clear and the oak table is rock solid.",
+      "name": "Andre V.",
+      "role": "Restaurant owner"
+    },
+    {
+      "quote": "Assembly service made move-in day easy.",
+      "name": "Nomsa K.",
+      "role": "Customer"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do you deliver across the Eastern Cape?",
+      "a": "Yes. We deliver in Port Elizabeth (Gqeberha), Uitenhage, and surrounding towns. Fees vary by distance and item size."
+    },
+    {
+      "q": "Is assembly included?",
+      "a": "Ground-floor delivery is included. Optional in-room assembly is available for a fee; ask for a quote."
+    },
+    {
+      "q": "What are typical lead times?",
+      "a": "In-stock items deliver within 3\u20137 working days. Made-to-order pieces usually take 3\u20136 weeks."
+    },
+    {
+      "q": "What is your return policy?",
+      "a": "Unused items in original packaging can be returned within 7 days. Custom finishes are final sale except for manufacturing faults."
+    },
+    {
+      "q": "How do I care for solid wood?",
+      "a": "Wipe spills immediately. Use coasters and felt pads. Refresh oil finishes periodically based on usage and climate."
+    }
+  ],
+  "contact": {
+    "phone": "+27 41 000 1234",
+    "whatsapp": "+27 72 000 5678",
+    "email": "hello@furniture.elixflare.com",
+    "address": "Walmer, Port Elizabeth (Gqeberha), South Africa",
+    "mapQuery": "Furniture Elixflare, Port Elizabeth",
+    "mapEmbedSrc": "https://maps.google.com/maps?q=Port%20Elizabeth%2C%20South%20Africa&z=12&output=embed"
+  }
+}
