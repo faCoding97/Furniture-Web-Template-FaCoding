@@ -1,9 +1,10 @@
 "use client";
 import site from "@/data/site.json";
 import { useEffect, useState } from "react";
-import { cn } from "@/lib/utils";
 
-const allowed = new Set([
+type NavItem = { label: string; href: string };
+
+const allowed = new Set<NavItem["label"]>([
   "Home",
   "Products",
   "All Products",
@@ -11,11 +12,16 @@ const allowed = new Set([
   "Contact",
 ]);
 
-function getNav() {
-  const base = site.nav.filter((n) => allowed.has(n.label));
-  // Enforce 3–4 links: Home, Products, optional About, Contact (#contact preferred)
-  const desired = [];
-  const byLabel = new Map(base.map((n) => [n.label, n]));
+function getNav(): NavItem[] {
+  // فقط آیتم‌های مجاز از JSON
+  const base: NavItem[] = (site.nav as NavItem[]).filter((n) =>
+    allowed.has(n.label)
+  );
+
+  // هدف: Home, Products/All Products, (About اختیاری), Contact (#contact fallback)
+  const byLabel = new Map<string, NavItem>(base.map((n) => [n.label, n]));
+
+  const desired: Array<NavItem | undefined> = [];
   desired.push(byLabel.get("Home") ?? { label: "Home", href: "/" });
   desired.push(
     byLabel.get("Products") ??
@@ -25,12 +31,14 @@ function getNav() {
   desired.push(
     byLabel.get("Contact") ?? { label: "Contact", href: "#contact" }
   );
-  // Deduplicate and trim to max 4
-  const seen = new Set();
-  const final = [];
+
+  // Dedupe امن + trim تا حداکثر ۴
+  const seen = new Set<string>();
+  const final: NavItem[] = [];
   for (const item of desired) {
-    const key = item.label + "|" + item.href;
-    if (!seen.has(key) && item) {
+    if (!item) continue; // <-- گارد مهم
+    const key = `${item.label}|${item.href}`;
+    if (!seen.has(key)) {
       seen.add(key);
       final.push(item);
     }
@@ -40,6 +48,7 @@ function getNav() {
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+
   useEffect(() => {
     const onHash = () => setOpen(false);
     window.addEventListener("hashchange", onHash);
@@ -64,7 +73,7 @@ export default function Header() {
         <nav className="hidden md:flex gap-6 text-sm">
           {nav.map((n) => (
             <a
-              key={n.label}
+              key={`${n.label}|${n.href}`}
               href={n.href}
               className="hover:text-[var(--brand)]">
               {n.label}
@@ -76,7 +85,7 @@ export default function Header() {
           className="md:hidden p-2 rounded-lg border border-black/10"
           aria-label={open ? "Close menu" : "Open menu"}
           onClick={() => setOpen((v) => !v)}>
-          <span className="i">☰</span>
+          <span>☰</span>
         </button>
       </div>
 
@@ -86,7 +95,7 @@ export default function Header() {
             className={`${site.layout.containerMax} mx-auto px-4 py-3 flex flex-col`}>
             {nav.map((n) => (
               <a
-                key={n.label}
+                key={`${n.label}|${n.href}`}
                 href={n.href}
                 className="py-2"
                 onClick={() => setOpen(false)}>

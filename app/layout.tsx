@@ -44,15 +44,15 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" dir="ltr">
-      <body
-        style={{
-          // CSS variables for theming from JSON
-          ["--brand" as any]: site.theme.brand,
-          ["--accent" as any]: site.theme.accent,
-          ["--bg" as any]: site.theme.bg,
-          ["--fg" as any]: site.theme.fg,
-        }}
-        className="antialiased debug">
+        <body
+          style={{
+            // CSS variables for theming from JSON
+            ["--brand" as any]: site.theme.brand,
+            ["--accent" as any]: site.theme.accent,
+            ["--bg" as any]: site.theme.bg,
+            ["--fg" as any]: site.theme.fg,
+          }}
+          className="antialiased">
         <Header />
         <main>{children}</main>
         <Footer />
